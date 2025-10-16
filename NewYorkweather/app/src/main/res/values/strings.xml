@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">New York Weather</string>
+    <string name="city_name">New York</string>
+    <string name="clouds">Clouds</string>
+    <string name="broken_clouds">broken clouds</string>
+    <string name="error_failed_response">Failed to get weather data</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="temperature_format">%1$.1f°C</string>
+</resources>
